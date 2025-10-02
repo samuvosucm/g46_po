@@ -1,0 +1,33 @@
+
+.titulo::before {
+    content: "★";
+    color: #d31b1b;
+}
+
+.opener {
+    font-weight: bold;
+}
+
+.opener::first-letter {
+    font-size: 2rem;
+}
+
+.leer-mas:hover {
+    color: #332211;
+}
+
+.new-icon {
+    width: 1rem;
+}
+
+.bg-x {
+    background-color: #aabbcc;
+}
+.bg-y {
+    background-color: #bbbbbb;
+}
+
+::selection {
+    background-color: #332211;
+    color: #ffffff;
+} 
