@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario - Suscripción a Revista</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <h1>Suscripción a la Revista</h1>
+
+    <form id = "form" action="">
+        <fieldset class = "apartado">
+            <legend class = "leyenda">
+                Datos personales
+            </legend>
+            <div class = "camposnombre">
+                <div class = "campo">
+                    <label for="inputnombre">Nombre</label>
+                    <input type="text" name="nombre" id="inputnombre">
+                </div>
+                <div class = "campo">
+                    <label for="inputapellido1">Primer apellido</label>
+                    <input type="text" name="apellido1" id="inputapellido1">
+                </div>
+                <div class = "campo">
+                    <label for="inputapellido2">Segundo apellido</label>
+                    <input type="text" name="apellido2" id="inputapellido2">
+                </div>
+            </div>
+            <div class = "campo">
+                <label for="inputdireccion">Dirección</label>
+                <input type="text" name="direccion" id="inputdireccion" placeholder="Calle o plaza, número y piso.">
+            </div>
+            <div class = "camposcorreo">
+                <div class = "campo">
+                    <label for="inputcorreo">E-Mail</label>
+                    <input type="email" name="correo" id="inputcorreo" placeholder="@" value="@">
+                </div>
+                <div class = "campo">
+                    <label for="inputcontrasena">Contraseña</label>
+                    <input type="password" name="contrasena" id="inputcontrasena">
+                </div>
+            </div>
+            <div class = "campo">
+                <label for="inputsexo">Sexo</label>
+                <div>
+                    <input type="radio" id="inputsexoh" name="inputsexo" value="inputsexoh" checked />
+                    <label for="inputsexoh">Hombre</label>
+                </div>
+                <div>
+                    <input type="radio" id="inputsexof" name="inputsexo" value="inputsexof" />
+                    <label for="inputsexof">Mujer</label>
+                </div>
+            </div>
+
+        </fieldset>
+        <fieldset class = "apartado">
+            <legend class = "leyenda">Nivel de estudios e intereses</legend>
+            <div class = "campo">
+                <label for="inputnvestudios">Nivel de estudios</label>
+                <select name="inputnvestudios" id="inputnvestudios">
+                    <option value="Certificado escolar">Certificado escolar</option>
+                    <option value="Certificado secundaria">Certificado secundaria</option>
+                    <option value="Certificado secundaria">Certificado bachillerato</option>
+                </select>
+            </div>
+            <div class = "">
+                <p class = "pspam" for="deporte">Recibir artículos sobre los siguientes temas:</p>
+                <div class = "spamcheckboxes">
+                    <div>
+                        <input type="checkbox" name="musica" id="cbmusica" >
+                        <label for="cbmusica">Música</label>
+                    </div>
+                    <div>
+                        <input type="checkbox" name="deportes" id="cbdeportes" >
+                        <label for="cbdeportes">Deportes</label>
+                    </div>
+                    <div>
+                        <input type="checkbox" name="cine" id="cbcine" >
+                        <label for="cbcine">Cine</label>
+                    </div>
+                    <div>
+                        <input type="checkbox" name="libros" id="cblibros" >
+                        <label for="cblibros">Libros</label>
+                    </div>
+                    <div>
+                        <input type="checkbox" name="ciencia" id="cbciencia" >
+                        <label for="cbciencia">Ciencia</label>
+                    </div>
+                </div>
+            </div>
+        </fieldset>
+        <fieldset class = "apartado">
+            <legend class = "leyenda">Comenzar de nuevo</legend>
+            <div>
+                <label for="borrarbtn">Borrar todos los datos del formulario y volver a empezar:</label>
+                <button type = "reset">Borrar todo</button>
+            </div>
+        </fieldset>
+        <fieldset class = "apartado">
+            <legend class = "leyenda">Enviar</legend>
+            no se 
+            <button type="submit">Enviar por correo</button>
+        </fieldset>
+    </form>
+
+</body>
+</html>
