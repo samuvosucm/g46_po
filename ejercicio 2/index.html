@@ -93,6 +93,24 @@
             </div>
         </fieldset>
         <fieldset class = "apartado">
+            <legend class = "leyenda">Datos sobre la revista</legend>
+            <div class = "campo">
+                <label for="inputfrecuencia">Frecuencia con la que se recibirá la revista:</label>
+                <select name="inputfrecuencia" id="inputfrecuencia">
+                    <option value="semanal">semanal</option>
+                    <option value="mensual">mensual</option>
+                </select>
+                <p>puedes mandar tu artículo sobre cualquier tema de los que tratamos. Nosotros lo valoraremos para que pueda ser publicado.</p>
+                <div>
+                    <label for="filearticulo">Mandar artículo:</label>
+                    <input type="file" name="articulo" id="filearticulo" >
+                </div>
+                <p>Si quieres mandar simplemente una opinión o comentario escríbelo aquí.</p>
+                <textarea name="textopinion" id="textopinion" placeholder="Escribe tu comentario:"></textarea>
+            </div>
+
+        </fieldset>
+        <fieldset class = "apartado">
             <legend class = "leyenda">Comenzar de nuevo</legend>
             <div>
                 <label for="borrarbtn">Borrar todos los datos del formulario y volver a empezar:</label>
@@ -101,7 +119,7 @@
         </fieldset>
         <fieldset class = "apartado">
             <legend class = "leyenda">Enviar</legend>
-            no se 
+            Enviar formulario por correo electrónico: Al pulsar el botón se abrirá la página de envío de correo: en esa página pulsa en enviar. 
             <button type="submit">Enviar por correo</button>
         </fieldset>
     </form>
