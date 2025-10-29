@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-wEmeIV1mKuiNpC+IOBjI7aAzPcEZeedi5yW5f2yOq55WWLwNGmvvx4Um1vskeMj0" crossorigin="anonymous">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Ejercicio 1 Bootstrap</title>
+  </head>
+  <script>
+    function hover(element, tipo) {
+        element.setAttribute('src', `${tipo}2.png`)
+    }
+
+    function unhover(element, tipo) {
+        element.setAttribute('src', `${tipo}1.png`)
+    }
+  </script> 
+  <body>
+    <div class="container">
+      <div class="row justify-content-center">
+
+        <div class="col-md-3">
+          <div class="card">
+            <div class="card-body">
+                <h4 class="card-title">Instagram</h4>
+                <img class="card-img-top" src="instagram1.png" onmouseover="hover(this, 'instagram')" onmouseout="unhover(this, 'instagram')">
+                <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam lectus sem, 
+                                    tempor vitae mattis malesuada, ornare sed erat. Pellentesque nulla dui, congue
+                                    nec tortor sit amet, maximus mattis dui.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card">
+            <div class="card-body">
+                <h4 class="card-title">Facebook</h4>
+                <img class="card-img-top" src="facebook1.png" onmouseover="hover(this, 'facebook')" onmouseout="unhover(this, 'facebook')">
+                <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam lectus sem, 
+                                    tempor vitae mattis malesuada, ornare sed erat. Pellentesque nulla dui, congue
+                                    nec tortor sit amet, maximus mattis dui.​</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card">
+            <div class="card-body">
+                <h4 class="card-title">Twitter</h4>
+                <img class="card-img-top" src="twitter1.png" onmouseover="hover(this, 'twitter')" onmouseout="unhover(this, 'twitter')">
+                <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam lectus sem, 
+                                    tempor vitae mattis malesuada, ornare sed erat. Pellentesque nulla dui, congue
+                                    nec tortor sit amet, maximus mattis dui.​</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </body>
+</html>
