@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<%- include("partials/head") %>
+
+    <body>
+
+        <%- include("partials/header", { user }) %>
+
+            <div class="container mt-4">
+
+                <h1>Listado de vehículos</h1>
+
+                <div id="vehiclesContainer" data-source="/vehiculo/bd/vehiculos">
+                    <%- include("partials/vehiclesList") %>
+                </div>
+
+            </div>
+
+
+            <script src="/js/bootstrap.bundle.min.js"></script>
+            <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+            <script src="/js/vehiclesList.js"></script>
+            <script src="/js/availableVehicles.js"></script>
+
+    </body>
+
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<%- include("partials/head") %>
+
+    <body>
+
+        <%- include("partials/header", { user }) %>
+
+            <div class="container mt-4 ">
+                <div class="d-flex align-items-center flex-column min-vh-100 mt-5">
+
+                    <h1>
+                        Reserva un vehículo
+                    </h1>
+                    <span id="server-error" class="text-danger"></span>
+
+                    <form id="reservationForm" class="w-100 mt-3" novalidate>
+
+                        <div class="row gx-3">
+                            <!-- Fecha inicio -->
+                            <div class="col-md-6 mt-2">
+                                <label for="fechaInicio" class="form-label">Fecha inicio</label>
+                                <input type="datetime-local" class="form-control" id="fechaInicio" name="fechaInicio"
+                                    required>
+                                <span class="error-text text-danger"></span>
+
+                            </div>
+
+                            <!-- Fecha fin -->
+                            <div class="col-md-6 mt-2">
+                                <label for="fechaFin" class="form-label">Fecha fin</label>
+                                <input type="datetime-local" class="form-control" id="fechaFin" name="fechaFin"
+                                    required>
+                                <span class="error-text text-danger"></span>
+
+                            </div>
+                        </div>
+
+
+                        <label for="vehicle" class="mt-2">Vehículo</label>
+                        <select id="vehicle" name="vehicle" class="form-select form-select-lg mb-2" required></select>
+
+
+                        <input type="submit" value="RESERVAR" class="btn-lg w-100 mt-4">
+
+                    </form>
+
+                </div>
+            </div>
+            <script src="/js/bootstrap.bundle.min.js"></script>
+            <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+            <script src="/js/reservationForm.js"></script>
+
+    </body>
+
+</html>

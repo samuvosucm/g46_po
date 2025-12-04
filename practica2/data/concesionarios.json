@@ -1,0 +1,20 @@
+[
+  {
+    "nombre": "Concesionario Madrid Centro",
+    "ciudad": "Madrid",
+    "direccion": "Calle Gran Vía 45",
+    "telefono_contacto": "915123456"
+  },
+  {
+    "nombre": "Concesionario Barcelona Norte",
+    "ciudad": "Barcelona",
+    "direccion": "Avenida Diagonal 200",
+    "telefono_contacto": "934567890"
+  },
+  {
+    "nombre": "Concesionario Sevilla Este",
+    "ciudad": "Sevilla",
+    "direccion": "Calle Luis Montoto 120",
+    "telefono_contacto": "955678123"
+  }
+]

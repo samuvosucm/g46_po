@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<%- include("partials/head") %>
+
+    <body>
+
+        <%- include("partials/header", { user }) %>
+
+            <div class="container mt-4">
+                <div class="d-flex flex-column justify-content-center align-items-center min-vh-100">
+
+                    <h1>
+                        Iniciar Sesión
+                    </h1>
+                    <span id="server-error" class="text-danger"></span>
+
+                    <b class="mt-2">¿No tienes una cuenta? <a href="/auth/register">Registrarse aquí.</a></b>
+                    <form id="loginForm" class="w-100 mt-5" novalidate>
+                        <label for="email" class="visually-hidden">Email</label>
+                        <input type="email" name="email" id="email" placeholder="Correo Electrónico"
+                            class="form-control form-control-lg mb-2" required>
+                        <span class="error-text text-danger"></span>
+                        <label for="password" class="visually-hidden">Password</label>
+                        <input type="password" name="password" id="password" placeholder="Contraseña"
+                            class="form-control form-control-lg mb-2">
+                        <span class="error-text text-danger"></span>
+
+                        <input type="submit" value="ENTRAR" class="btn-lg w-100">
+
+                    </form>
+
+                </div>
+            </div>
+            <script src="/js/bootstrap.bundle.min.js"></script>
+            <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+            <script src="/js/login.js"></script>
+
+    </body>
+
+</html>
