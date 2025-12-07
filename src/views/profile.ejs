@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<%- include("partials/head") %>
+
+    <body>
+
+        <%- include("partials/header", { user }) %>
+
+            <div class="main px-4 py-2">
+
+                <div class="container mt-4">
+
+                    <h1>Mi perfil</h1>
+
+                    <div class="row mt-4">
+                        <div class="col-3"><strong>Nombre:</strong></div>
+                        <div class="col-9"><span id="nombre"></span></div>
+                    </div>
+                    <hr>
+                    <div class="row mt-2">
+                        <div class="col-3"><strong>Correo Electrónico:</strong></div>
+                        <div class="col-9"><span id="email"></span></div>
+                    </div>
+                    <hr>
+                    <div class="row mt-2">
+                        <div class="col-3"><strong>Rol:</strong></div>
+                        <div class="col-9"><span id="rol"></span></div>
+                    </div>
+                    <hr>
+                    <div class="row mt-2">
+                        <div class="col-3"><strong>Teléfono:</strong></div>
+                        <div class="col-9"><span id="telefono"></span></div>
+                    </div>
+                    <hr>
+                    <div class="row mt-2">
+                        <div class="col-3"><strong>Concesionario:</strong></div>
+                        <div class="col-9"><span id="concesionario"></span></div>
+                    </div>
+                    <hr>
+
+                    <footer class="d-flex justify-content-center mt-5">
+                        <button id="logoutButton" class="btn">Cerrar Sesión</button>
+                    </footer>
+
+                </div>
+            </div>
+
+            <script src="/js/bootstrap.bundle.min.js"></script>
+            <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+            <script src="/js/profile.js"></script>
+            <script src="/js/accesibilidad.js"></script>
+    </body>
+
+</html>

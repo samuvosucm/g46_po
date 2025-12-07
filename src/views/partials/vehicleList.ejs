@@ -1,0 +1,21 @@
+<span class="error-text text-danger text-center fs-3 d-block"></span>
+
+<div id="vehicles-grid" class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4 mt-5">
+</div>
+
+<template id="vehicle-template">
+    <div class="col">
+        <div class="card h-100 shadow-sm border-0">
+            <img src="" class="card-img-top vehicle-img" alt="Imagen del vehículo">
+            <div class="card-body">
+                <h5 class="card-title text-truncate"></h5>
+                <p class="card-text mb-0">
+                    <strong>Matrícula:</strong> <span class="matricula"></span><br>
+                    <strong>Autonomía:</strong> <span class="autonomia"></span> km<br>
+                    <strong>Plazas:</strong> <span class="plazas"></span><br>
+                    <strong>Concesionario:</strong> <span class="concesionario"></span>
+                </p>
+            </div>
+        </div>
+    </div>
+</template>

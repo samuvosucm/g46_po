@@ -1,0 +1,75 @@
+<form id="editForm" class="w-100 mx-auto p-4 rounded shadow-sm" novalidate>
+    <div class="row gx-4 gy-3 mb-3">
+        <div class="col-md-6">
+            <label for="matricula" class="form-label">Matrícula</label>
+            <input type="text" class="form-control" id="matricula" name="matricula" required>
+            <span class="error-text text-danger"></span>
+        </div>
+        <div class="col-md-6">
+            <label for="marca" class="form-label">Marca</label>
+            <input type="text" class="form-control" id="marca" name="marca" required>
+            <span class="error-text text-danger"></span>
+        </div>
+    </div>
+    <div class="row gx-4 gy-3 mb-3">
+        <div class="col-md-6">
+            <label for="modelo" class="form-label">Modelo</label>
+            <input type="text" class="form-control" id="modelo" name="modelo" required>
+            <span class="error-text text-danger"></span>
+        </div>
+        <div class="col-md-6">
+            <label for="anio_matriculacion" class="form-label">Año de matriculación</label>
+            <input type="number" class="form-control" id="anio_matriculacion" name="anio_matriculacion" required>
+            <span class="error-text text-danger"></span>
+        </div>
+    </div>
+    <div class="row gx-4 gy-3 mb-3">
+        <div class="col-md-6">
+            <label for="numero_plazas" class="form-label">Número de plazas</label>
+            <input type="number" class="form-control" id="numero_plazas" name="numero_plazas" required>
+            <span class="error-text text-danger"></span>
+        </div>
+        <div class="col-md-6">
+            <label for="autonomia_km" class="form-label">Autonomía (km)</label>
+            <input type="number" class="form-control" id="autonomia_km" name="autonomia_km">
+            <span class="error-text text-danger"></span>
+        </div>
+    </div>
+
+
+    <div class="row gx-4 gy-3 mb-3">
+        <div class="col-md-6">
+            <label for="color" class="form-label">Color</label>
+            <input type="text" class="form-control" id="color" name="color" required>
+            <span class="error-text text-danger"></span>
+        </div>
+        <div class="col-md-6">
+            <label for="estado" class="form-label">Estado</label>
+            <select id="estado" name="estado" class="form-select" required>
+                <option value="disponible">Disponible</option>
+                <option value="reservado">Reservado</option>
+                <option value="mantenimiento">En mantenimiento</option>
+            </select>
+            <span class="error-text text-danger"></span>
+        </div>
+    </div>
+    <div class="row gx-4 gy-3 mb-3">
+
+        <div class="col-md-12">
+            <label for="id_concesionario" class="form-label">Concesionario</label>
+            <select id="id_concesionario" name="id_concesionario" class="form-select" required></select>
+            <span class="error-text text-danger"></span>
+        </div>
+    </div>
+    <div class="row gx-4 gy-3 mb-3">
+        <div class="col-md-12">
+            <label for="imagen" class="form-label">Imagen</label>
+            <input type="file" name="imagen" class="form-control">
+            <img id="currentImagePreview" src="" style="height:100px; display:none; margin-top:10px;" />
+            <span class="error-text text-danger"></span>
+        </div>
+    </div>
+
+    <div class="form-errors text-danger text-center mb-3"></div>
+
+</form>

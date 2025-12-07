@@ -1,0 +1,136 @@
+{
+  "concesionarios": [
+    {
+      "nombre": "Concesionario Madrid Centro",
+      "ciudad": "Madrid",
+      "direccion": "Calle Gran Vía 45",
+      "telefono_contacto": "644430223"
+    },
+    {
+      "nombre": "Concesionario Barcelona Norte",
+      "ciudad": "Barcelona",
+      "direccion": "Avenida Diagonal 200",
+      "telefono_contacto": "644430223"
+    },
+    {
+      "nombre": "Concesionario Valencia Sur",
+      "ciudad": "Valencia",
+      "direccion": "Calle Colón 15",
+      "telefono_contacto": "644430224"
+    },
+    {
+      "nombre": "Concesionario Sevilla Este",
+      "ciudad": "Sevilla",
+      "direccion": "Avenida de Andalucía 30",
+      "telefono_contacto": "644430225"
+    },
+    {
+      "nombre": "Concesionario Bilbao Norte",
+      "ciudad": "Bilbao",
+      "direccion": "Calle Gran Vía 100",
+      "telefono_contacto": "644430226"
+    }
+  ],
+  "vehiculos": [
+    {
+      "matricula": "1234ABC",
+      "marca": "Tesla",
+      "modelo": "Model 3",
+      "anio_matriculacion": 2022,
+      "numero_plazas": 5,
+      "autonomia_km": 500,
+      "color": "Rojo",
+      "imagen": "tesla1.png"
+    },
+    {
+      "matricula": "5678DEF",
+      "marca": "Renault",
+      "modelo": "Zoe",
+      "anio_matriculacion": 2021,
+      "numero_plazas": 5,
+      "autonomia_km": 300,
+      "color": "Azul",
+      "imagen": "volvo1.png"
+    },
+    {
+      "matricula": "9101GHI",
+      "marca": "BMW",
+      "modelo": "i3",
+      "anio_matriculacion": 2020,
+      "numero_plazas": 4,
+      "autonomia_km": 250,
+      "color": "Blanco",
+      "imagen": "bmw_i3.png"
+    },
+    {
+      "matricula": "1121JKL",
+      "marca": "Nissan",
+      "modelo": "Leaf",
+      "anio_matriculacion": 2019,
+      "numero_plazas": 5,
+      "autonomia_km": 270,
+      "color": "Verde",
+      "imagen": "nissan_leaf.png"
+    },
+    {
+      "matricula": "3141MNO",
+      "marca": "Hyundai",
+      "modelo": "Kona EV",
+      "anio_matriculacion": 2021,
+      "numero_plazas": 5,
+      "autonomia_km": 400,
+      "color": "Negro",
+      "imagen": "hyundai_kona.png"
+    },
+    {
+      "matricula": "5161PQR",
+      "marca": "Volkswagen",
+      "modelo": "ID.3",
+      "anio_matriculacion": 2022,
+      "numero_plazas": 5,
+      "autonomia_km": 350,
+      "color": "Gris",
+      "imagen": "vw_id3.png"
+    },
+    {
+      "matricula": "7181STU",
+      "marca": "Audi",
+      "modelo": "e-tron",
+      "anio_matriculacion": 2021,
+      "numero_plazas": 5,
+      "autonomia_km": 450,
+      "color": "Plateado",
+      "imagen": "audi_etron.png"
+    },
+    {
+      "matricula": "9202VWX",
+      "marca": "Mercedes",
+      "modelo": "EQC",
+      "anio_matriculacion": 2022,
+      "numero_plazas": 5,
+      "autonomia_km": 420,
+      "color": "Blanco",
+      "imagen": "mercedes_eqc.png"
+    },
+    {
+      "matricula": "1222YZA",
+      "marca": "Porsche",
+      "modelo": "Taycan",
+      "anio_matriculacion": 2021,
+      "numero_plazas": 4,
+      "autonomia_km": 450,
+      "color": "Rojo",
+      "imagen": "porsche_taycan.png"
+    },
+    {
+      "matricula": "3242BCD",
+      "marca": "Kia",
+      "modelo": "EV6",
+      "anio_matriculacion": 2022,
+      "numero_plazas": 5,
+      "autonomia_km": 500,
+      "color": "Azul",
+      "imagen": "kia_ev6.png"
+    }
+  ]
+}

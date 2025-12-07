@@ -1,2 +1,0 @@
-$(getVehicles('/vehiculo/bd/vehiculos'));
-
